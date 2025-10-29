@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0ygn0veath45"]
+
+[ext_resource type="Script" uid="uid://bhi7wor1qjy5o" path="res://character_body_3d.gd" id="1_ypml3"]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+script = ExtResource("1_ypml3")
