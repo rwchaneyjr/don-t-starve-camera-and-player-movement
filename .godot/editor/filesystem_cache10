@@ -1,0 +1,31 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1762292810
+icon.svg::CompressedTexture2D/CompressedTexture2D::9118381333222485341::1761766754::1761766760::1::::<><><>0<>0<>220bfaea2d5fa208a966be61ec3f11f1<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://gd/::1761856591
+animation_player.gd::GDScript/GDScript::1832079079612724687::1761811575::0::1::::<>AnimationPlayer<><>0<>0<><>::
+animation_player_2.gd::GDScript/GDScript::6976415051988814138::1761810970::0::1::::<>AnimationPlayer<><>0<>0<><>::
+CameraScript.gd::GDScript/GDScript::7255797114677618305::1761769719::0::1::::<>Node3D<><>0<>0<><>::
+character_body_3d.gd::GDScript/GDScript::2896240605217902514::1761777501::0::1::::<>CharacterBody3D<><>0<>0<><>::
+heartmove.gd::GDScript/GDScript::6261591226478329479::1761856591::0::1::::<>CharacterBody3D<><>0<>0<><>::
+node_3d.gd::GDScript/GDScript::2868612789691746147::1761767702::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.gd::GDScript/GDScript::6300137058346159665::1761773269::0::1::::<>RefCounted<><>0<>0<><>::
+::res://models/::1761822038
+heart (2).glb::PackedScene/PackedScene::3350880157125158178::1761778787::1761814040::1::::<><><>0<>0<>378f9c4d9910e564143aa0daf8c99bfe<>res://.godot/imported/heart (2).glb-8b787d0ffb2b33c651449991ee42ac0a.scn::
+heart (3).fbx::PackedScene/PackedScene::5502041078724286206::1761778777::1761814045::1::::<><><>0<>0<>4e3e7a437533aa9e2d61e189ebae6d7c<>res://.godot/imported/heart (3).fbx-e5233e67b3748feb9405df2272c6dd58.scn::
+heartGoodCPY.fbx::PackedScene/PackedScene::825140490664552959::1761811422::1761814052::1::::<><><>0<>0<>4be457edb8c4d406ce62f9bc507dd90f<>res://.godot/imported/heartGoodCPY.fbx-4f692d98aa71fe97f493221cc0e4c3e1.scn::
+letterA.glb::PackedScene/PackedScene::666086336938103775::1761822038::1761822038::1::::<><><>0<>0<>a90ab854a720a44e94aa35252ac12c25<>res://.godot/imported/letterA.glb-3e763326219be8d5696fb6f1276319bc.scn::
+letterD.glb::PackedScene/PackedScene::3207575182348995021::1761822027::1761814278::1::::<><><>0<>0<>b6577579fcd5d3952010f990f77b6117<>res://.godot/imported/letterD.glb-d783d38b5d6904aa40395bb207f34976.scn::
+letterG.glb::PackedScene/PackedScene::6366039043441511559::1761814249::1761814254::1::::<><><>0<>0<>50231567bfbaa88d0b14935bd5a5986f<>res://.godot/imported/letterG.glb-aa34c1945ce8f085d175bd2a1532fa3a.scn::
+letterL.glb::PackedScene/PackedScene::3459375433822605491::1761821899::1761821925::1::::<><><>0<>0<>b7a6ce01f4b094b08f162d16e54557d1<>res://.godot/imported/letterL.glb-56f770eb8d65bbabbb6f9aa61f562c7e.scn::
+letterO1.glb::PackedScene/PackedScene::9116654096618307291::1761814332::1761814333::1::::<><><>0<>0<>b5344c0f86063ace5e6cba253dd2faa2<>res://.godot/imported/letterO1.glb-bb0ec8cd6a4f9bedffe66c19a9e146a9.scn::
+letterO.glb::PackedScene/PackedScene::936116723673995834::1761814284::1761814284::1::::<><><>0<>0<>5d025c78cf3bb0bddc858c7dbc940519<>res://.godot/imported/letterO.glb-3e2e1f483f97470a4c57d8c8b345b698.scn::
+::res://scenes/::1761857375
+DSP.tscn::PackedScene::8963917071112053740::1761857375::0::1::::<><><>0<>0<><>::uid://bhi7wor1qjy5o::::res://gd/character_body_3d.gd
+HeartChar.tscn::PackedScene::6450253234400546396::1761857375::0::1::::<><><>0<>0<><>::uid://cvhfq0r55dqj4::::res://gd/heartmove.gd<>uid://1dqcso2lprln::::res://gd/animation_player.gd
+heart_(3).tscn::PackedScene/PackedScene::2553855726302407097::1761856364::0::1::::<><><>0<>0<><>::uid://cknh2vqxnovlu::::res://models/heart (3).fbx
+heart_good_cpy.tscn::PackedScene/PackedScene::7367262553618536211::1761856364::0::1::::<><><>0<>0<><>::uid://l0x7cqrpcrp4::::res://models/heartGoodCPY.fbx
+letterG.glb::PackedScene/PackedScene::6366039043441511559::1761814228::1761814217::1::::<><><>0<>0<>a63be6233b8b6f4584c1be33470e50a8<>res://.godot/imported/letterG.glb-7d871f37a8ffb5103c894e90e247c893.scn::
+letterO.glb::PackedScene/PackedScene::8589478703583925104::1761814222::1761814200::1::::<><><>0<>0<>95ec6356816648bea44f037c43745a9c<>res://.godot/imported/letterO.glb-98589dc9549e435cc05887abd1796eb3.scn::
+mainScene.tscn::PackedScene::496116552912490477::1761857375::0::1::::<><><>0<>0<><>::uid://dbm06hwsk0rtp::::res://gd/CameraScript.gd<>uid://cx5sy1aeect3i::::res://scenes/HeartChar.tscn
+node_3d_2.gd::GDScript/GDScript::1467452989040636907::1761814902::0::1::::<>Node3D<><>0<>0<><>::
+player.tscn::PackedScene/PackedScene::2397408070240405394::1761814121::0::1::::<><><>0<>0<><>::uid://cv03lppdpr1i8::::res://gd/player.gd

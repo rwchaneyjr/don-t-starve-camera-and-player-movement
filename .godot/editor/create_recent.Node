@@ -1,0 +1,8 @@
+Node3D
+AnimationPlayer
+CharacterBody3D
+Camera3D
+DirectionalLight3D
+CollisionShape3D
+MeshInstance3D
+StaticBody3D
